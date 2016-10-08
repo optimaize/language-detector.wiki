@@ -33,7 +33,9 @@ For example this machine https://www.hetzner.de/de/hosting/produkte_rootserver/p
 
 #### For Android
 
-If you run the language detector on mobile devices, then you may want to look at the fork from user eclectice at https://github.com/eclectice/language-detector (gradle, short text profiles) and I think there was another fork also with a Maven multi module project. I Fabian have no experience with Android.
+If you run the language detector on mobile devices, then you may want to look at the fork from user eclectice at https://github.com/eclectice/language-detector (gradle, short text profiles) or another version of the original software as Maven multi module project https://github.com/rmtheis/language-detection
+
+I Fabian have no experience with Android.
 
 
 ### How to measure
