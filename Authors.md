@@ -22,3 +22,7 @@
 * Features not (yet) integrated here:
   * profiles stored as Java code
   * Maven multi-module project to reduce size for Android apps
+
+###### Contributors
+
+* Many contributors have made small fixes, added language profiles, asked questions that lead to improvements.
