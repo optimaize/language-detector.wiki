@@ -20,6 +20,12 @@ In a quick test I have replaced this map with a `Map<String, float[]>`. That mea
 
 Another option is to use the Trove Java collections library instead of a JDK HashMap. Then a char[] could be used as map key instead of an expensive String. This means either including another library, or copy-pasting some code. See http://trove.starlight-systems.com/overview there is an example with `char[]` and `CharArrayStrategy implements TObjectHashingStrategy`.
 
+Java 9 will reduce the amount of memory consumed by strings.
+
+* Latin1 strings will use have the memory: http://openjdk.java.net/jeps/254
+* Space improvement for interned strings, and sharing among multiple JVM instances: http://openjdk.java.net/jeps/250
+* Then there's the feature for automatic string deduplication in G1: http://openjdk.java.net/jeps/192 and G1 will become the default garbage collector http://openjdk.java.net/jeps/248
+
 
 ### Is this necessary
 
